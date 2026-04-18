@@ -16,11 +16,14 @@ uv run python train.py --model vqvae
 Scripts will train for 3 epochs and automatically save the reconstructed test images to the `results/` folder.
 
 ### AutoEncoder
-**Original / Reconstructed**
-![AutoEncoder Original](results/autoencoder/original.png)
-![AutoEncoder Reconstructed](results/autoencoder/reconstructed.png)
+Original Image  
+![AutoEncoder Original](results/autoencoder/original.png)  
+Reconstructed Image  
+![AutoEncoder Reconstructed](results/autoencoder/reconstructed.png)  
+
 
 ### VQ-VAE
-**Original / Reconstructed**
-![VQ-VAE Original](results/vqvae/original.png)
+Original Image  
+![VQ-VAE Original](results/vqvae/original.png)  
+Reconstructed Image  
 ![VQ-VAE Reconstructed](results/vqvae/reconstructed.png)
