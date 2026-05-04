@@ -47,7 +47,7 @@ def main():
     for epoch in range(NUM_EPOCHS):
         total_loss = 0.0
         for batch_idx, (img, _) in enumerate(train_loader):
-            if args.model == "vqvae":
+            if args.model in ("vqvae", "rqvae"):
                 output, vq_loss = model(img)
                 recon_loss = criterion(output, img)
                 loss = recon_loss + vq_loss
@@ -69,7 +69,7 @@ def main():
         img, _ = next(iter(test_loader))
 
         # Forward pass through the model
-        if args.model == "vqvae":
+        if args.model in ("vqvae", "rqvae"):
             output, _ = model(img)
         else:
             output = model(img)
